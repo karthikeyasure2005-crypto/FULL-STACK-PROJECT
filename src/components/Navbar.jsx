@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { FiMenu, FiX, FiLogOut, FiUser, FiHome, FiSearch, FiBriefcase, FiSettings } from 'react-icons/fi';
-
+//yeah yeah
 const Navbar = () => {
   const { user, logout, isAdmin, isProfessional } = useAuth();
   const navigate = useNavigate();
